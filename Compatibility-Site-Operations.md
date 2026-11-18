@@ -1,5 +1,3 @@
-# Compatibility Site Operations
-
 The public site has two entry points: the Project Portal at index.html and the standalone Compatibility Database at compatibility.html. The database retains GameCube/Wii search, filters, game details, GameSettings and test-report submission. The repository also tracks the shared service worker (sw.js) and web app manifest (manifest.json).
 
 ## Local preview

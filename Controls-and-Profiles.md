@@ -1,5 +1,3 @@
-# Controls and Profiles
-
 This page explains the bundled GameCube/Wii controller profiles and the boundaries of the muOS SDL input map.
 
 ## In breve

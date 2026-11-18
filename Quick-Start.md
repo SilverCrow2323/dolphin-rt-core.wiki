@@ -1,5 +1,3 @@
-# Quick Start
-
 This page covers the safe first install and first launch of the current **muOS Andromeda** Rt:Core package.
 
 ## In breve

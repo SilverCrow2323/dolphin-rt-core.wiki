@@ -1,5 +1,3 @@
-# Compatibility Database
-
 The Compatibility Database is the community report browser for Nintendo GameCube and Nintendo Wii titles. It compares observed results on specific handheld, firmware and emulator configurations.
 
 ## Source of truth

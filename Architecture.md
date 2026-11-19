@@ -1,5 +1,3 @@
-# Architecture
-
 Dolphin Rt:Core is a multi-deliverable repository. Keep the root README as the canonical release and support matrix.
 
 ## Main areas

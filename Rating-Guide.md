@@ -1,5 +1,3 @@
-# Rating Guide
-
 Use the lowest rating that accurately describes the tested experience. Ratings should reflect real gameplay, not theoretical compatibility.
 
 | Rating | Meaning | Boot | Playability |

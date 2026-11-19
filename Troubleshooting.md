@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Start with the least destructive check. Keep the exact firmware, package and device details with every diagnostic report.
 
 > [!IMPORTANT]

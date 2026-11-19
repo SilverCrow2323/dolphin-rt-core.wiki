@@ -1,5 +1,3 @@
-# Compatibility Data Model
-
 The Compatibility Database and the LÖVE Rt:UI frontend read the same schema v2 compatibility database. The website reads the bundled Rt:UI JSON; the handheld boot updater also serves a root JSON copy into the runtime data directory. These two tracked copies must remain byte-identical.
 
 ## Source files
@@ -10,7 +8,7 @@ The Compatibility Database and the LÖVE Rt:UI frontend read the same schema v2 
 
 Do not update one compatibility database copy without updating the other. tools/normalize_games_data.py verifies parity in --check mode and writes both with --write.
 
-## Schema v2
+## Scheme v2
 
 The root contains:
 
